@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dimensiunea religioasă a existenței</title>
+<style>
+:root{--ink:#f5f0e6;--muted:#c9c0ae;--gold:#d9b66f;--gold2:#f0d99f;--bg:#10131b;--panel:#1b202b;--line:rgba(232,207,153,.22)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#354052 0,#171c27 42%,#0c0f16 100%);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.75}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+header{min-height:440px;padding:76px 22px 58px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(7,10,16,.15),rgba(7,10,16,.8)),url('https://www.heymoldova.com/fileadmin/archivio/heymoldova/enogastronomia/Veronet_II_-_0_copertina_rom_-_ottobre_2019_01.JPG') center 43%/cover}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,11,17,.78),rgba(8,11,17,.48),rgba(8,11,17,.78))}
+.hero{position:relative;z-index:1;max-width:950px;animation:rise 1.1s ease both}
+.eyebrow{letter-spacing:5px;text-transform:uppercase;color:var(--gold2);font:12px Arial,sans-serif}
+h1{font-size:clamp(34px,6vw,68px);line-height:1.12;margin:20px 0;color:#fff3d7;text-shadow:0 4px 25px #000;letter-spacing:.4px}
+.authors{font:15px/1.8 Arial,sans-serif;color:#eee2c8;letter-spacing:1px;margin:18px 0 0}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(13,16,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px 12px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+nav button{border:1px solid rgba(217,182,111,.38);background:transparent;color:#e9dfca;padding:11px 19px;border-radius:30px;cursor:pointer;font:600 13px Arial,sans-serif;letter-spacing:.3px;transition:.25s}
+nav button:hover,nav button.active{background:var(--gold);color:#171923;border-color:var(--gold);transform:translateY(-2px);box-shadow:0 7px 22px #0005}
+main{max-width:1120px;margin:auto;padding:50px 22px 80px}
+.section{display:none;animation:fade .55s ease}
+.section.active{display:block}
+.kicker{font:12px Arial,sans-serif;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+h2{font-size:clamp(29px,4vw,43px);line-height:1.2;color:var(--gold2);margin:8px 0 22px}
+h3{font-size:23px;color:#f1dba9;margin:30px 0 10px}
+p{color:#e5dfd4;margin:0 0 16px;font-size:17px}
+.lead{font-size:19px;color:#f5ead5;max-width:900px}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:25px 0}
+.card{background:linear-gradient(145deg,rgba(38,45,58,.92),rgba(23,28,39,.94));border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 14px 40px #0002}
+.card h3{margin-top:0}
+figure{margin:24px 0;background:#171c26;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 15px 35px #0004}
+figure img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;transition:transform .7s}
+figure:hover img{transform:scale(1.025)}
+figcaption{font:12px/1.6 Arial,sans-serif;color:#c8bda8;padding:10px 14px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.gallery figure{margin:0}
+.gallery img{height:auto;max-height:none;object-fit:contain}
+ul{padding-left:23px;color:#e5dfd4;font-size:16px}
+li{padding:4px 0}
+.highlight{color:var(--gold2);font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:18px 0;background:#171d28;border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold2);background:#252c39}
+td{color:#e2dccf}
+.note{border-left:3px solid var(--gold);padding:15px 20px;background:#d9b66f12;margin:22px 0;color:#eee3cf}
+footer{text-align:center;color:#9f988b;border-top:1px solid var(--line);padding:30px 15px;font:12px Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){header{min-height:390px;padding:55px 18px}.grid,.gallery{grid-template-columns:1fr}nav{gap:7px}nav button{padding:10px 13px;font-size:12px}main{padding:35px 16px 60px}p{font-size:16px}table{font-size:13px}th,td{padding:9px}}
+
+.timeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px auto;max-width:720px;justify-content:center}
+.tl{background:#171d28;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:16px;text-align:center}
+.tl b{display:block;font-size:26px;color:var(--gold2);margin-bottom:4px}
+.tl span{font:13px/1.5 Arial,sans-serif;color:#d8cfbc}
+.pyramid{max-width:760px;margin:26px auto;display:flex;flex-direction:column;align-items:center;gap:5px}
+.pyramid div{padding:15px 20px;text-align:center;border:1px solid var(--line);border-radius:0;background:linear-gradient(145deg,rgba(60,70,90,.9),rgba(30,36,50,.95));clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);font:14px/1.5 Arial,sans-serif;color:#eee3cf}
+.pyramid div b{display:block;font:bold 19px Georgia,serif;color:var(--gold2)}
+.pyramid .p1{width:40%}.pyramid .p2{width:55%}.pyramid .p3{width:70%}.pyramid .p4{width:85%}.pyramid .p5{width:100%}
+.stat{font:bold 38px Georgia,serif;color:var(--gold2);line-height:1.1;margin-bottom:6px}
+@media(max-width:700px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.pyramid{gap:6px;margin:20px auto}.pyramid div{clip-path:polygon(6% 0,94% 0,100% 100%,0 100%);padding:12px 16px;font-size:12px;line-height:1.35;overflow-wrap:anywhere}.pyramid div b{font-size:16px}.pyramid .p1{width:62%}.pyramid .p2{width:72%}.pyramid .p3{width:82%}.pyramid .p4{width:91%}.pyramid .p5{width:100%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+<h1>Dimensiunea religioasă a existenței</h1>
+  <div class="authors">Alex Varga · Pop Cătălin · Țermure Alexandru · Csillag Kevin</div>
+ </div>
+</header>
+<nav aria-label="Navigare capitole">
+ <button class="active" data-target="evul">Evul mediu</button>
+ <button data-target="biserica">Biserica</button>
+ <button data-target="preotul">Preotul medieval</button>
+ <button data-target="carti">Cărți, predici și mănăstiri</button>
+</nav>
+<main>
+<section id="evul" class="section active">
+ <div class="kicker">Capitolul I</div>
+ <h2>Evul mediu</h2>
+ <p class="lead">Înainte să vorbim despre Biserică, trebuie să înțelegem lumea în care trăiau oamenii. Evul Mediu a fost o perioadă lungă, cu o societate împărțită pe trepte și cu o viață grea pentru majoritatea oamenilor. Tocmai în această lume nesigură, credința a devenit un sprijin esențial.</p>
+
+ <h3>1. Încadrarea istorică a Evului Mediu</h3>
+ <p>Evul Mediu este perioada dintre <span class="highlight">Antichitate</span> și <span class="highlight">Epoca Modernă</span>. În Europa, a durat aproximativ o mie de ani, între secolele al V-lea și al XV-lea. Fiind o perioadă atât de lungă, în ea au avut loc transformări importante în organizarea politică, economică, socială și religioasă a Europei.</p>
+ <div class="timeline">
+  <div class="tl"><b>476</b><span>Căderea Imperiului Roman de Apus - începutul convențional</span></div>
+  <div class="tl"><b>1453</b><span>Căderea Constantinopolului - sfârșitul convențional</span></div>
+ </div>
+ <p>Istoricii au stabilit aceste date ca repere, pentru că trecerea de la o epocă la alta nu s-a făcut peste noapte. Începutul este legat de anul 476, iar sfârșitul de căderea Constantinopolului.</p>
+ <div class="rule"></div>
+ <h3>2. Organizarea societății medievale românești</h3>
+ <p>În spațiul românesc, societatea medievală era organizată <span class="highlight">ierarhic</span>, adică pe trepte sociale, în funcție de proprietatea asupra pământului și de obligațiile economice și sociale. La noi întâlnim cinci categorii principale: <strong>domnitori, boieri, clerici, orășeni și țărani</strong>.</p>
+ <div class="pyramid">
+  <div class="p1"><b>Domnitori</b>Conducătorii supremi ai statului, cu putere politică, militară și judecătorească</div>
+  <div class="p2"><b>Boieri</b>Stăpâneau moșii întinse, ocupau dregătorii și aveau privilegii</div>
+  <div class="p3"><b>Clerici</b>Conduceau viața religioasă, educația și cultura scrisă</div>
+  <div class="p4"><b>Orășeni</b>Meșteșugari și negustori din târguri și orașe</div>
+  <div class="p5"><b>Țărani</b>Marea majoritate a populației (liberi și dependenți), munceau pământul</div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>Domnitori</h3><p>Se aflau în vârful ierarhiei (voievozi sau domni). Aveau autoritatea supremă în stat, conduceau armata, împărțeau dreptatea și stăpâneau domeniul domnesc.</p></div>
+  <div class="card"><h3>Boieri</h3><p>Formau elita laică. Dețineau proprietăți funciare mari (moșii), participau la sfatul domnesc, îndeplineau dregătorii și aveau obligații militare.</p></div>
+  <div class="card"><h3>Clerici</h3><p>Se ocupau de viața religioasă și aveau un rol esențial în cultură, învățământ și copierea cărților. Mănăstirile și episcopiile dețineau, de asemenea, moșii importante.</p></div>
+  <div class="card"><h3>Orășeni</h3><p>Locuiau în târguri și orașe, fiind meșteșugari și negustori. Ei asigurau schimburile comerciale și plăteau dări către domnie.</p></div>
+  <div class="card"><h3>Țărani</h3><p>Erau cea mai numeroasă categorie socială, împărțiți în țărani liberi (moșneni, răzeși) și dependenți (rumâni, vecini, iobagi), care lucrau pământul și suportau principalele dări și obligații.</p></div>
+ </div>
+ <p>Relațiile dintre <strong>domnitori, boieri, clerici, orășeni și țărani</strong> erau influențate direct de proprietatea asupra pământului și de obligațiile economice și sociale ale fiecărei trepte.</p>
+
+
+ <div class="rule"></div>
+ <h3>3. Viața oamenilor de rând</h3>
+ <p>Pentru a înțelege bine epoca, trebuie să ne uităm nu doar la domnii, bătăliile și boierii, ci și la viața de zi cu zi a oamenilor obișnuiți din Țara Românească, Moldova și Transilvania.</p>
+ <ul>
+  <li><strong>Satele și orașele:</strong> marea majoritate a populației trăia la sate, dar existau și târguri și orașe dezvoltate prin meșteșuguri și comerț — precum Suceava, Târgoviște, Brașov, Sibiu sau Sighișoara (orașele din Transilvania având legături comerciale strânse cu Europa Centrală).</li>
+  <li><strong>Locuințele:</strong> casele de la țară erau modeste, construite din materiale locale - lemn, lut, nuiele, paie sau șindrilă (iar uneori bordeie săpate parțial în pământ) -, cu puține camere și condiții de igienă simple.</li>
+  <li><strong>Mâncarea:</strong> se baza pe pâine, mălai (din mei sau, mai târziu, din porumb), terciuri de cereale, fasole, varză, ceapă, brânzeturi, lapte și fructe din gospodărie. Carnea se mânca mai rar, în special la sărbători sau toamna, la tăierea porcilor.</li>
+  <li><strong>Pericolele:</strong> viața de zi cu zi era marcată de ani de foamete (provocați de secetă sau ploi excesive), incursiuni și războaie, biruri grele și boli contagioase.</li>
+ </ul>
+ <div class="note"><strong>Epidemiile și ciuma.</strong> În Evul Mediu, molimele și ciuma loveau periodic Țările Române, adesea pe rutele comerciale sau în vreme de război, provocând pierderi grele de vieți omenești și frică în comunități.</div>
+
+ <div class="rule"></div>
+ <h3>4. Speranța de viață și mortalitatea</h3>
+ <div class="grid">
+  <div class="card"><div class="stat">25-35 ani</div><p>Speranța de viață la naștere în societățile medievale. Este o medie care trebuie înțeleasă corect.</p></div>
+  <div class="card"><div class="stat">50-60 ani</div><p>Cât puteau ajunge cei care supraviețuiau copilăriei, uneori chiar mai mult.</p></div>
+ </div>
+ <p>Mortalitatea infantilă era foarte ridicată: mulți copii mureau în primii ani de viață, iar asta trăgea media în jos. <strong>Nu înseamnă că oamenii mureau în mod obișnuit la 30 de ani.</strong> Problema era o copilărie foarte periculoasă.</p>
+ <p>Cauzele mortalității ridicate erau bolile infecțioase, epidemiile, lipsa unor tratamente medicale eficiente, igiena precară și alimentația insuficientă. Nu există suficiente registre demografice medievale ca să stabilim o cifră exactă la noi, dar condițiile de trai erau determinate de aceiași factori.</p>
+
+ <div class="rule"></div>
+ <h3>5. Ocupațiile oamenilor de rând</h3>
+ <p>Agricultura și păstoritul reprezentau baza economiei în Moldova, Țara Românească și Transilvania, completate în sate și orașe de meșteșuguri, comerț și alte îndeletniciri legate de resursele locale.</p>
+ <table><tr><th>Ocupație</th><th>Activitate</th></tr>
+  <tr><td>Țărani</td><td>Cultivarea pământului (cereale, legume, viță-de-vie) și creșterea animalelor în gospodărie</td></tr>
+  <tr><td>Păstori</td><td>Creșterea oilor (esențială în zonele de deal și de munte, oferind hrană, lână și piei)</td></tr>
+  <tr><td>Fierari</td><td>Prelucrarea metalelor: unelte agricole, potcoave și arme</td></tr>
+  <tr><td>Tâmplari și dulgheri</td><td>Prelucrarea lemnului pentru case, unelte și care</td></tr>
+  <tr><td>Țesători</td><td>Producerea pânzei, a stofelor și a îmbrăcămintei</td></tr>
+  <tr><td>Negustori</td><td>Comerț la târguri și transportul mărfurilor între provinciile românești și țările vecine</td></tr>
+  <tr><td>Alte îndeletniciri</td><td>Apicultura (stupăritul), pescuitul, vânătoarea și olăritul</td></tr>
+ </table>
+ <p><strong>Rolul femeilor.</strong> Femeile contribuiau esențial la economia gospodăriei: pregăteau mâncarea, țeseau și coseau hainele, îngrijeau animalele și participau la muncile agricole. În orașe, ele puteau lucra și în comerț sau în atelierele meșteșugărești.</p>
+
+
+ <figure><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Agricultural_labours_-_Livre_des_profits_ruraux_%28late_15th_C%29%2C_f.305_-_BL_Add_MS_19720.jpg" alt="Miniatură medievală care prezintă diferite munci agricole"><figcaption>Munci agricole într-o miniatură de la sfârșitul secolului al XV-lea, din manuscrisul <em>Livre des profits ruraux</em> (British Library, Add. MS 19720, f. 305). Sursa: <a href="https://commons.wikimedia.org/wiki/File:Agricultural_labours_-_Livre_des_profits_ruraux_(late_15th_C),_f.305_-_BL_Add_MS_19720.jpg" target="_blank" rel="noopener" style="color:#f0d99f">Wikimedia Commons - British Library</a>.</figcaption></figure>
+
+
+ <div class="rule"></div>
+
+</section>
+<section id="biserica" class="section">
+ <div class="kicker">Capitolul II</div>
+ <h2>Biserica</h2>
+ <p class="lead">În Evul Mediu, religia a reprezentat axul central al existenței umane, oferind explicații despre lume și mântuire, legitimitate puterii politice, educație, cultură și asistență socială.</p>
+ <figure><img src="https://doxologia.ro/sites/default/files/styles/max_1300x1300/public/articol/2025/02/manastirea_nicula_doxologia-9.jpg?itok=A1xxONgd" alt="Interiorul bisericii de la Mănăstirea Nicula"><figcaption>Interiorul bisericii de la Mănăstirea Nicula. Foto: Doxologia.</figcaption></figure>
+ <h3>1. Contextul european: organizarea Bisericii în Evul Mediu</h3>
+ <p>În anul 1054, creștinismul s-a divizat oficial prin Marea Schismă, conturând două modele instituționale majore.</p>
+ <p><strong>Europa Apuseană - Biserica Catolică.</strong> Avea o structură centralizată și piramidală, condusă de Papă, episcopul Romei, considerat urmașul Sfântului Petru și conducătorul suprem al Bisericii. În plan spiritual și adesea politic, autoritatea sa se extindea și asupra regilor, potrivit doctrinei teocrației papale. Ierarhia cuprindea cardinali, arhiepiscopi, episcopi și preoți de parohie. Limba de cult și de cultură era latina.</p>
+ <p><strong>Europa Răsăriteană - Biserica Ortodoxă.</strong> Avea o organizare sinodală, descentralizată administrativ, dar unitară dogmatic. Modelul tradițional era cel al Pentarhiei, formată din cinci patriarhii: Constantinopol, Alexandria, Antiohia, Ierusalim și Roma; ulterior, în lumea ortodoxă, Moscova a dobândit un rol important. Patriarhul de Constantinopol era <em>primus inter pares</em> („primul între egali”). Relația cu puterea laică era definită de simfonia bizantină: împăratul sau domnul proteja Biserica, iar Biserica legitima autoritatea monarhului.</p>
+ <h3>2. Organizarea Bisericii în Țara Românească</h3>
+ <p>În spațiul românesc, Biserica era de rit ortodox și se afla în sfera de influență a Patriarhiei de Constantinopol. Limba de cult și de cancelarie a fost slavona, până când limba română s-a impus treptat, în secolele XVII-XVIII.</p>
+ <h3>Înființarea și ierarhia instituțională</h3>
+ <ul>
+  <li><strong>1359:</strong> Domnitorul Nicolae Alexandru a obținut de la Patriarhia de Constantinopol recunoașterea Mitropoliei Ungrovlahiei. Sediul inițial a fost la Curtea de Argeș, apoi s-a mutat la Târgoviște, iar în 1668 la București. Primul mitropolit a fost Iachint de Vicina.</li>
+  <li><strong>1370:</strong> Vladislav I (Vlaicu Vodă) a înființat Mitropolia Severinului, și pentru a contracara presiunile catolice ale Regatului Ungariei.</li>
+  <li><strong>Episcopiile sufragane:</strong> Pe măsură ce populația și teritoriul s-au dezvoltat, au fost create episcopii subordonate Mitropoliei Ungrovlahiei, printre cele importante numărându-se Râmnic (cca. 1503) și Buzău (cca. 1500).</li>
+ </ul>
+ <h3>Funcțiile bisericești și clerul</h3>
+ <p>Clerul era împărțit în două categorii: clerul monahal, format din călugări, din rândul cărora se alegea conducerea superioară a Bisericii, și clerul de mir, format din preoții de parohie, care se puteau căsători înainte de hirotonire.</p>
+ <table><tr><th>Funcția / rangul</th><th>Rol și atribuții</th></tr>
+ <tr><td>Mitropolitul</td><td>Conducea Biserica din țară, era un sfetnic important al domnului, îl ungea și îl încorona pe acesta și putea avea atribuții de judecată în probleme religioase și morale.</td></tr>
+ <tr><td>Episcopii</td><td>Conduceau eparhiile, hirotoneau preoți, administrau bunurile bisericești din teritoriu și judecau litigii locale, inclusiv în probleme de căsătorie, divorț și moștenire.</td></tr>
+ <tr><td>Egumenii (stareții)</td><td>Conduceau mănăstiri precum Tismana, Cozia și Snagov, administrau moșiile și coordonau călugării, școlile și atelierele de copiere a manuscriselor.</td></tr>
+ <tr><td>Protopopii</td><td>Reprezentau episcopul la nivel local, supravegheau preoții de mir și colectau dările bisericești.</td></tr>
+ <tr><td>Preoții de mir și diaconii</td><td>Slujeau în bisericile satelor și orașelor, oficiau botezuri, cununii și înmormântări și țineau legătura cu membrii comunității.</td></tr></table>
+ <h3>3. Numirea în funcții</h3>
+ <p><strong>Mitropolitul și episcopii</strong> erau aleși de un sinod la care participau ierarhi și mari boieri, iar alegerea trebuia confirmată de domnitor, care înmâna cârja arhierească, simbol al autorității spirituale. Pentru mitropolit era necesară și confirmarea Patriarhului de Constantinopol.</p>
+ <p><strong>Egumenii</strong> erau aleși de soborul călugărilor, cu acordul ctitorului și al mitropolitului. În secolele XVI-XVII, unele mănăstiri au fost „închinate” Locurilor Sfinte, precum Muntele Athos și Ierusalim, iar egumenii greci puteau fi numiți de acolo.</p>
+ <p><strong>Preoții de sat</strong> erau propuși de comunitate sau de stăpânul moșiei și hirotoniți de episcop, după verificarea cunoștințelor de citire și cântare bisericească.</p>
+ <h3>4. Ctitorirea și ridicarea bisericilor</h3>
+ <p>Ridicarea unei biserici sau mănăstiri, numită ctitorie, era considerată un act important de credință, dar și o dovadă de putere și prestigiu. Ctitorul urmărea și pomenirea sa și a familiei sale.</p>
+ <ul>
+  <li><strong>Ctitoriile domnești:</strong> Domnitorii ridicau ansambluri mănăstirești din vistieria țării sau din averea personală. Exemple: Cozia, asociată cu Mircea cel Bătrân; Curtea de Argeș, cu Neagoe Basarab; Mănăstirea Dealu, cu Radu cel Mare. Acestea puteau servi drept necropole domnești, centre culturale cu tipografii și școli și locuri de refugiu în caz de război.</li>
+  <li><strong>Ctitoriile boierești:</strong> Marii boieri construiau biserici pe moșiile proprii; un exemplu este ctitoria familiei Craioveștilor de la Bistrița. În pronaos se afla adesea tabloul votiv, în care ctitorul și familia sa țineau macheta bisericii.</li>
+  <li><strong>Bisericile obștești:</strong> În satele libere, comunitatea contribuia împreună la ridicarea unor biserici mai modeste, adesea din lemn, cu ajutorul meșterilor locali.</li>
+ </ul>
+ <p><strong>Înzestrarea (dania).</strong> Pentru a funcționa, biserica primea printr-un act oficial, numit hrisov, sate, moșii, vii, mori, scutiri de taxe și obiecte de cult precum icoane, cărți și veșminte. Aceste danii asigurau întreținerea lăcașului și a clerului.</p>
+ <h3>5. Rolul social și cultural al Bisericii</h3>
+ <p>Biserica organiza viața spirituală, dar era și un centru de educație și cultură. Mănăstirile aveau școli, biblioteci și ateliere de copiere a manuscriselor. În 1508, Macarie a înființat tiparnița de la Mănăstirea Dealu. Unele așezăminte ofereau îngrijire bolnavilor, adăpost călătorilor și ajutor celor săraci.</p>
+ <div class="grid">
+  <div class="card"><h3>Spiritual</h3><p>Organiza slujbele, sărbătorile și ceremoniile religioase și oferea îndrumare credincioșilor.</p></div>
+  <div class="card"><h3>Educațional</h3><p>Găzduia școli, biblioteci și ateliere în care se copiau și se păstrau manuscrise.</p></div>
+  <div class="card"><h3>Social</h3><p>Unele așezăminte întrețineau bolnițe, ofereau adăpost și ajutor celor aflați în nevoie.</p></div>
+  <div class="card"><h3>Politic și economic</h3><p>Legitima autoritatea domnitorilor și administra sate, moșii, mori, vii și ateliere.</p></div>
+ </div>
+</section>
+
+<section id="preotul" class="section">
+  <div class="kicker">Capitolul III</div>
+  <h2>Preotul medieval</h2>
+  <p class="lead">În Evul Mediu, preotul era una dintre persoanele importante ale comunității. El conducea slujbele și îi însoțea pe oameni la botez, cununie și înmormântare, dar putea avea și rol de sfătuitor, dascăl sau mediator.</p>
+  <p>În acest capitol sunt prezentate principalele confesiuni și roluri clericale din spațiul românesc medieval. Situația nu era identică în toate regiunile și în toate secolele; practicile se schimbau în funcție de comunitate, autorități și nivelul de pregătire.</p>
+
+  <div class="gallery">
+    <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich_Schwantz_von_Springfels_-_Oltenian_Orthodox_monk_and_priest%2C_1722_watercolor.png" alt="Acuarelă din 1722 cu un călugăr ortodox și un preot de mir"><figcaption>Un călugăr ortodox și un preot de mir din Oltenia, reprezentați într-o acuarelă din 1722. Imaginea este puțin mai târzie decât Evul Mediu și este folosită ca reper comparativ. Sursa: Wikimedia Commons.</figcaption></figure>
+    <figure><img src="https://smarthistory.org/wp-content/uploads/2020/01/balinesti-11b-scaled.jpg" alt="Pictură murală medievală din biserica Bălinești"><figcaption>Frescă medievală din Biserica Sfântul Nicolae de la Bălinești. Picturile bisericești sunt surse importante pentru studierea costumului și a reprezentării clericilor. Sursa: Smarthistory.</figcaption></figure>
+  </div>
+  <div class="note"><strong>Precizare:</strong> imaginile sunt reprezentări istorice sau obiecte păstrate în muzee. Înfățișarea exactă a preoților de sat nu era uniformă, iar unele imagini prezintă clerici de rang înalt, sfinți sau personaje din picturi religioase.</div>
+
+  <h3>1. Introducere: De ce conta preotul în comunitatea medievală?</h3>
+  <p>În Evul Mediu, biserica era centrul vieții religioase din sat și din oraș, iar preotul era una dintre persoanele importante ale comunității. Pentru oamenii care nu știau să scrie și să citească, preotul nu era doar cel care ținea slujbele, ci și sfătuitorul lor, cel care le boteza copiii, îi cununa și îi înmormânta. În unele comunități, el putea fi printre puținii oameni cu carte, astfel că oamenii apelau la el pentru a citi sau a redacta un document, pentru sfaturi ori pentru a ajuta la împăcarea unor neînțelegeri.</p>
+  <p>În Țara Românească și Moldova, majoritatea românilor aparțineau tradiției ortodoxe. În Transilvania, pe lângă comunitățile ortodoxe românești, trăiau maghiari, sași și secui, între care existau comunități catolice; după Reforma din secolul al XVI-lea s-au răspândit și confesiuni protestante, precum luteranismul și calvinismul. Situația religioasă a regiunii era, așadar, diversă.</p>
+
+  <h3>2. Preoții ortodocși</h3>
+  <p><strong>Cum deveneau preoți.</strong> Pregătirea se făcea adesea prin ucenicie pe lângă un preot, dascăl sau într-o mănăstire. Candidatul învăța să citească, să cânte și să cunoască rânduiala slujbelor. În unele familii, preoția se transmitea frecvent de la tată la fiu, dar nu era un drept automat: candidatul trebuia să fie acceptat și hirotonit de episcop. În anumite perioade, românii ortodocși din Transilvania apelau la ierarhi din Țara Românească sau Moldova pentru hirotonire.</p>
+  <p><strong>Treptele clerului.</strong> În clerul de mir se aflau diaconul, preotul de parohie și protopopul, care coordona mai multe parohii. În clerul monahal se aflau călugării și ieromonahii (călugări hirotoniți preoți). Egumenul sau starețul conducea mănăstirea. Episcopii și mitropoliții proveneau, în tradiția ortodoxă, din clerul monahal.</p>
+  <p><strong>Limba slujbelor.</strong> În spațiul românesc, slavona a fost mult timp limba principală a cărților și slujbelor bisericești. Începând cu secolele XVI-XVII, folosirea limbii române s-a extins treptat prin traducerea și tipărirea cărților religioase; schimbarea nu s-a produs simultan în toate regiunile.</p>
+  <p><strong>Veșmintele și înfățișarea.</strong> În viața de zi cu zi, preotul de sat purta haine obișnuite pentru regiunea și epoca sa, de regulă simple. La slujbă îmbrăca veșminte liturgice, precum stiharul, epitrahilul, brâul, mânecuțele și felonul. Clericii ortodocși sunt adesea reprezentați cu barbă și păr mai lung, însă aspectul putea varia în funcție de rang, tradiție și perioadă.</p>
+  <p><strong>Viața de familie.</strong> Preoții de mir se puteau căsători înainte de hirotonire. După hirotonire nu se puteau recăsători dacă rămâneau văduvi. Călugării și episcopii trăiau în celibat. Soția preotului, numită în mod obișnuit preoteasă, participa la viața gospodăriei și a comunității.</p>
+  <p><strong>Întreținerea și veniturile.</strong> Preoții de sat nu aveau, în general, un salariu modern, fix, plătit de stat. Se întrețineau din gospodărie, din pământul pe care îl lucrau și din darurile credincioșilor pentru slujbe, oferite în bani sau produse. În funcție de loc și perioadă, puteau exista scutiri ori obligații fiscale diferite; acestea nu erau identice pentru toți preoții.</p>
+  <p><strong>Comportamentul și rolul social.</strong> Preotului i se cereau credință, cumpătare și purtare morală. În mediul rural, unii preoți munceau pământul alături de ceilalți membri ai comunității. Nivelul de educație varia: unii cunoșteau mai ales cărțile și rânduiala slujbei, în timp ce preoții și călugării din mănăstiri sau centre urbane puteau fi cărturari, copiști, cronicari ori învățători.</p>
+
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Medieval_Orthodox_priest%27s_liturgical_robe_in_Moscow.jpg" alt="Epitrahil și felon, veșminte liturgice ortodoxe"><figcaption>Exemplu de veșminte ortodoxe: epitrahilul și felonul. Fotografie de muzeu, nu obiect datat sigur în Evul Mediu. Sursa: <a href="https://commons.wikimedia.org/wiki/File:Medieval_Orthodox_priest%27s_liturgical_robe_in_Moscow.jpg" target="_blank" rel="noopener" style="color:#f0d99f">Wikimedia Commons</a>.</figcaption></figure>
+
+  <h3>3. Preoții catolici</h3>
+  <p><strong>Prezența și formarea.</strong> În Transilvania, preoții catolici slujeau în comunități maghiare, săsești și secuiești, precum și în alte comunități catolice. Pregătirea lor se făcea în școli de pe lângă catedrale, episcopii și mănăstiri. În secolele de după Reforma catolică, seminariile au devenit o parte mai organizată a pregătirii clerului.</p>
+  <p><strong>Treptele clerului.</strong> În clerul catolic se aflau diaconul, preotul de parohie și ierarhia episcopală. În unele zone existau și arhidiaconi, canonici și ordine monahale, precum benedictinii, franciscanii și dominicanii.</p>
+  <p><strong>Limba slujbelor.</strong> În Evul Mediu, liturghia Bisericii Catolice de rit latin se celebra în latină. Predica și explicațiile adresate credincioșilor puteau fi rostite în limba locală, pentru a fi înțelese de comunitate.</p>
+  <p><strong>Veșmintele și înfățișarea.</strong> În reprezentările clerului latin apar frecvent sutana sau haine clericale lungi, iar tonsura - un semn distinctiv al clerului în anumite perioade. La slujbă se foloseau veșminte precum alba, stola și casula. Formele și regulile vestimentare s-au schimbat de-a lungul secolelor.</p>
+  <p><strong>Viața de familie.</strong> În Biserica Latină, celibatul clerului a fost consolidat și impus prin reformele medievale, în special în secolele XI-XII. Prin urmare, preoții catolici de rit latin nu se căsătoreau.</p>
+  <p><strong>Întreținerea.</strong> Parohiile catolice puteau primi dijmă, venituri din proprietăți, donații și contribuții pentru anumite servicii religioase. Nivelul veniturilor varia mult între parohii rurale și instituții urbane bogate; nu toți preoții aveau un statut material înalt.</p>
+  <p><strong>Rolul social.</strong> Clericii catolici puteau îndeplini funcții de încredere, precum redactarea actelor, predarea în școli sau administrarea instituțiilor bisericești. Accesul la aceste roluri depindea de educație și de poziția în ierarhie.</p>
+
+  <h3>4. Preoții și pastorii reformați</h3>
+  <p>În secolul al XVI-lea, Reforma religioasă a schimbat viața unor comunități din Transilvania. Mulți sași au adoptat luteranismul, iar numeroși maghiari au devenit calvini; au existat și comunități unitariene. În aceste biserici, slujitorii erau numiți de obicei pastori.</p>
+  <p><strong>Pregătirea și numirea.</strong> Pastorii puneau accent pe educație, citirea Bibliei și predicare. Ei studiau în școli și colegii ale comunităților, iar unii urmau studii în străinătate. Alegerea sau numirea lor era reglementată de comunitatea și conducerea bisericii.</p>
+  <p><strong>Organizarea.</strong> În multe biserici reformate, ierarhia era mai simplă decât în Biserica Catolică. Existau pastori, conducători regionali și diferite forme de organizare sinodală. Totuși, structura nu era identică în toate confesiunile protestante.</p>
+  <p><strong>Limba slujbelor.</strong> Reforma a încurajat folosirea limbilor vorbite de credincioși în predică și în cult. În Transilvania s-au tipărit cărți religioase în germană, maghiară și română. Diaconul Coresi, activ la Brașov în secolul al XVI-lea, a contribuit important la tipărirea cărților în limba română, deși activitatea sa nu trebuie redusă doar la propaganda protestantă.</p>
+  <p><strong>Veșmintele.</strong> În multe comunități protestante, pastorii au folosit robe sobre, de tip talar, mai ales în contexte de predare și predicare. Îmbrăcămintea varia după confesiune, regiune și epocă.</p>
+  <p><strong>Viața de familie și întreținerea.</strong> Pastorii protestanți se puteau căsători. Comunitățile îi întrețineau prin contribuții, venituri parohiale, dijmă sau folosirea casei și a terenului parohial, după regulile locale.</p>
+  <p><strong>Rolul social.</strong> Pastorul era predicator, învățător și îndrumător al comunității. În multe locuri, bisericile protestante au susținut școlile, tipărirea cărților și ajutorarea persoanelor nevoiașe.</p>
+
+  <h3>5. Comparație între preotul ortodox, preotul catolic și pastorul protestant</h3>
+  <table><tr><th>Criteriu</th><th>Ortodox</th><th>Catolic de rit latin</th><th>Pastor protestant</th></tr>
+    <tr><td>Familia</td><td>Preotul de mir se putea căsători înainte de hirotonire.</td><td>Celibat clerical.</td><td>Se putea căsători.</td></tr>
+    <tr><td>Limba cultului</td><td>Slavona a fost folosită mult timp; româna s-a răspândit treptat.</td><td>Latina în liturghia medievală; predica putea fi în limba locală.</td><td>Limba comunității, în funcție de confesiune.</td></tr>
+    <tr><td>Pregătirea</td><td>Ucenicie, dascăli, mănăstiri și verificare de către episcop.</td><td>Școli episcopale și mănăstirești; ulterior seminarii.</td><td>Școli și colegii, cu accent pe Biblie și predicare.</td></tr>
+    <tr><td>Veșminte</td><td>Veșminte liturgice; în reprezentări apar adesea barba și părul lung.</td><td>Alba, stola, casula; tonsura în anumite perioade.</td><td>Adesea robe sobre, dar practica varia.</td></tr>
+    <tr><td>Conducere</td><td>Episcop, mitropolit și organizare sinodală.</td><td>Episcop și Papă.</td><td>Structuri diferite, de regulă sinodale sau regionale.</td></tr>
+    <tr><td>Întreținere</td><td>Gospodărie, daruri, venituri parohiale și uneori scutiri.</td><td>Dijmă, proprietăți, donații și contribuții.</td><td>Contribuții ale comunității și venituri parohiale.</td></tr>
+  </table>
+
+  <h3>6. Viața în comunitate, sărbători și momente grele</h3>
+  <p><strong>Sărbătorile.</strong> Duminicile și marile sărbători religioase adunau comunitatea la biserică. După slujbe, oamenii puteau discuta probleme locale, păstra obiceiuri și împărți ajutoare celor săraci.</p>
+  <p><strong>Credința prin imagini și cărți.</strong> Frescele, icoanele și manuscrisele transmiteau scene și învățături biblice. Pentru cei care nu știau să citească, picturile bisericești puteau funcționa ca mijloc vizual de învățare. Mai târziu, tiparnițele și școlile au contribuit la răspândirea cărților.</p>
+  <p><strong>Greutăți și crize.</strong> În vremuri de foamete, epidemii sau războaie, oamenii căutau sprijin spiritual și practic la preot, pastor sau mănăstire. Unele așezăminte ofereau ajutor, adăpost ori îngrijire, însă resursele lor nu erau nelimitate și diferau de la un loc la altul.</p>
+
+</section>
+<section id="carti" class="section">
+ <div class="kicker">Capitolul IV</div>
+ <h2>Cărți, predici și mănăstiri faimoase</h2>
+ <p class="lead">Acest capitol prezintă dimensiunea religioasă a existenței în Evul Mediu românesc: rolul Bisericii, credința oamenilor, cărțile religioase și mănăstirile din acea perioadă.</p>
+ <figure><img src="https://www.stefancelmare.ro/gallery/poza1_39.jpg" alt="Miniatură dintr-un tetraevanghel medieval"><figcaption>Miniatură din Tetraevanghelul de la Humor (1473).</figcaption></figure>
+ <h3>1. Rolul religiei în viața oamenilor</h3>
+ <p>În Evul Mediu, religia ocupa un loc foarte important în viața oamenilor. Aceștia credeau în Dumnezeu și considerau că toate lucrurile care li se întâmplă sunt legate de voința Lui. Oamenii mergeau la biserică, se rugau, țineau post și participau la sărbătorile religioase.</p>
+ <p>Pe lângă credința creștină, existau și diferite superstiții. De exemplu, oamenii credeau în deochi, blesteme, farmece și strigoi. Foloseau descântece și alte obiceiuri pentru a se proteja de lucrurile rele.</p>
+ <p>Potrivit lui Neagu Djuvara, în cartea <em>Între Orient și Occident</em>, Biserica era pentru omul de rând un loc în care găsea liniște și protecție, mai ales într-o perioadă în care existau multe războaie, sărăcie și nedreptăți.</p>
+ <h3>2. Legătura dintre Biserică și puterea politică</h3>
+ <p>Biserica avea o legătură strânsă cu domnitorii. Aceștia sprijineau construirea bisericilor și mănăstirilor și uneori deveneau ctitorii lor.</p>
+ <p>Mitropolitul avea o poziție importantă și participa la ceremonia de încoronare a domnitorului, prin ungerea și binecuvântarea acestuia.</p>
+ <p>Religia ortodoxă era foarte importantă pentru români și, în timp, a ajuns să fie asociată și cu identitatea lor. Renunțarea la credință era considerată un lucru foarte grav.</p>
+ <h3>3. Preoții și călugării</h3>
+ <p>Preoții erau persoane importante în comunitate. Ei țineau slujbele, botezau copiii, oficiau cununiile și înmormântările și îi îndrumau pe oameni.</p>
+ <p>După cum prezintă Neagu Djuvara, majoritatea preoților și călugărilor proveneau din familii de țărani. Preoții trăiau în mare parte din banii sau produsele primite de la oameni pentru slujbe.</p>
+ <p>Nu toți aveau o educație foarte bună, iar unii călători străini au criticat nivelul lor de pregătire.</p>
+ <p>Preoții aveau uneori și rolul de învățători, deoarece îi învățau pe copiii de la sate să citească și să scrie. Călugării, în schimb, se ocupau de rugăciune, copierea cărților și păstrarea manuscriselor.</p>
+ <h3>4. Cărți religioase și predici</h3>
+ <p>Mănăstirile erau principalele centre de cultură. Acolo se copiau manuscrise, se traduceau texte și se tipăreau cărți religioase.</p>
+ <p>Printre cele mai cunoscute lucrări se numără:</p>
+ <ul>
+  <li><span class="highlight">„Învățăturile lui Neagoe Basarab către fiul său Theodosie”</span>, care conține sfaturi despre credință, comportament și responsabilitățile unui conducător.</li>
+  <li><span class="highlight">„Psaltirea în versuri”</span> de Dosoftei, publicată în 1673, care reprezintă o traducere în versuri a Psalmilor.</li>
+  <li><span class="highlight">„Didahiile”</span> lui Antim Ivireanul, o colecție de predici prin care acesta transmitea oamenilor învățături creștine.</li>
+ </ul>
+ <p>Predicile erau importante deoarece mulți oameni nu știau să citească, așa că aflau învățăturile religioase ascultându-le în timpul slujbelor.</p>
+ <figure><img src="https://www.vacante-excursii.ro/storage/uploads/alexandru-cel-bun-1590994120.jpg" alt="Frescă medievală cu clerici"><figcaption>Frescă medievală cu o procesiune de clerici.</figcaption></figure>
+ <h3>5. Biserici și mănăstiri</h3>
+  <p>Bisericile și mănăstirile erau locuri de rugăciune, dar aveau și alte roluri. Ele reprezentau centre de cultură, educație și ajutor pentru oameni.</p>
+  <p>Unele mănăstiri aveau terenuri agricole, animale, mori și ateliere, astfel încât își puteau asigura singure cele necesare traiului. În perioadele de război, oamenii din satele apropiate se puteau refugia în spatele zidurilor acestora.</p>
+ 
+ 
+ 
+ 
+ <div class="card">
+  <h3>Mănăstirea Nicula - județul Cluj</h3>
+  <p>Un exemplu apropiat de noi este <span class="highlight">Mănăstirea Nicula</span>, din județul Cluj, cunoscută ca unul dintre cele mai vechi așezăminte monahale din România. Prima biserică de lemn de aici este atestată din anul 1552. Un lucru foarte cunoscut legat de acest loc este icoana Maicii Domnului, pictată în 1681 de preotul Luca din Iclod. Potrivit mărturiilor vremii, icoana ar fi lăcrimat în anul 1699, timp de câteva săptămâni. Din acel moment, Nicula a devenit un loc important de pelerinaj, unde credincioșii veneau să se roage.</p>
+  <p><a href="https://www.manastireanicula.ro/" target="_blank" rel="noopener" style="color:#f0d99f">Site-ul Mănăstirii Nicula ↗</a></p>
+ </div>
+ <div class="gallery" style="margin-top:20px">
+  <figure><img src="https://www.heymoldova.com/fileadmin/archivio/heymoldova/enogastronomia/Veronet_II_-_0_copertina_rom_-_ottobre_2019_01.JPG" alt="Mănăstirea Voroneț"><figcaption>Mănăstirea Voroneț.</figcaption></figure>
+  <figure><img src="https://doxologia.ro/sites/default/files/styles/max_1300x1300/public/articol/2025/02/manastirea_nicula_doxologia-9.jpg?itok=A1xxONgd" alt="Interior de biserică la Nicula"><figcaption>Mănăstirea Nicula - interiorul bisericii.</figcaption></figure>
+ </div>
+ <p>Alte exemple de mănăstiri medievale cunoscute sunt <span class="highlight">Mănăstirea Putna</span>, ctitorită de Ștefan cel Mare, <span class="highlight">Mănăstirea Voroneț</span> și <span class="highlight">Mănăstirea Curtea de Argeș</span>.</p>
+ <p>Mănăstirile aveau și biblioteci cu numeroase cărți. Pe lângă lucrările religioase, existau și cărți de matematică, fizică și geografie.</p>
+ 
+ <h3>6. Arta religioasă</h3>
+ <p>Arta din acea perioadă era strâns legată de religie. Bisericile erau decorate cu picturi și icoane care prezentau scene din Biblie și din viața lui Iisus Hristos.</p>
+ <p>Acestea aveau și un rol educativ, deoarece îi ajutau pe oamenii care nu știau să citească să înțeleagă poveștile și învățăturile religioase.</p>
+ 
+ <p class="lead">Vă mulțumesc pentru atenție!</p>
+</section>
+</main>
+<footer>Dimensiunea religioasă a existenței în Evul Mediu românesc · Proiect realizat de Alex Varga, Pop Cătălin, Țermure Alexandru și Csillag Kevin</footer>
+<script>
+const buttons = document.querySelectorAll('nav button');
+const sections = document.querySelectorAll('.section');
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    buttons.forEach(item => item.classList.remove('active'));
+    sections.forEach(section => section.classList.remove('active'));
+    button.classList.add('active');
+    document.getElementById(button.dataset.target).classList.add('active');
+    window.scrollTo({top: document.querySelector('nav').offsetTop, behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
